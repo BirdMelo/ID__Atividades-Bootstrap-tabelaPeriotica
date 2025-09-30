@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.row .col {
+    font-size: 10px;
+}
+
+.purple {
+    background-color: #6f42c1 !important;
+}
+.light-green {
+    background-color: #20c997 !important;
+}
+.blood_red {
+    background-color: #B02A37 !important;
+}
+.pumpkin-orange {
+    background-color: #fd7e14 !important;
+}
+#label {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+#label .row {
+    display: flex;
+    gap: 8px;
+}
+#label .row button {
+    font-size: 1rem;
+}
